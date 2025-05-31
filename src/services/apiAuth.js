@@ -39,6 +39,7 @@ export async function googleLogin() {
     },
   });
   if (error) {
+    console.error(error);
     throw new Error(error.message);
   }
   return data;
@@ -52,6 +53,7 @@ export async function facebookLogin() {
     },
   });
   if (error) {
+    console.error(error);
     throw new Error(error.message);
   }
   return data;

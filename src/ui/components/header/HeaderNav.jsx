@@ -11,9 +11,6 @@ export default function HeaderNav() {
         <li>
           <NavLink to="/shop">Shop</NavLink>
         </li>
-        <li>
-          <NavLink to="/blogs">Blogs</NavLink>
-        </li>
       </ul>
     </nav>
   );

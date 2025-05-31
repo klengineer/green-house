@@ -19,7 +19,7 @@ export default function Hero() {
           <Link to="/shop">Shop Now</Link>
         </Button>
       </div>
-      <div className="relative">
+      <div className="relative h-full w-full">
         <img className="w-full" src={heroImage} alt="green plant hero image" />
       </div>
     </div>

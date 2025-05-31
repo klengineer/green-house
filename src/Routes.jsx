@@ -11,7 +11,6 @@ import Cart from "./features/cart/Cart";
 import { DefaultLayout } from "./layouts";
 import { Home, Shop } from "./pages";
 import Account from "./pages/Account";
-import Blogs from "./pages/Blogs";
 import ProtectedRoute from "./ui/ProtectedRoute.jsx";
 
 const myRouter = createBrowserRouter([
@@ -55,10 +54,6 @@ const myRouter = createBrowserRouter([
       {
         path: "shop/cart",
         element: <Cart />,
-      },
-      {
-        path: "blogs",
-        element: <Blogs />,
       },
       {
         path: "account",
