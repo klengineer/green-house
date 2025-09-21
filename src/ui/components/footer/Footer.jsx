@@ -145,7 +145,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="border-primary/20 text-grey-dark/60 border-t-1 py-8 text-center text-2xl font-semibold">
-        &copy; 2025 made by NEVO {"<3"}
+        &copy; 2025 made by Carlos Humberto
       </div>
     </footer>
   );
